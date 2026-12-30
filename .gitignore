@@ -1,0 +1,6 @@
+# Keys and passwords: keep them here, never in a notebook
+.env
+credentials*
+secrets*
+
+.ipynb_checkpoints/
